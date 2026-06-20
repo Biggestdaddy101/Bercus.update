@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>Bercus Updates</title>
+        <link>https://Biggestdaddy101.github.io/Bercus.update/appcast.xml</link>
+        <description>Bercus app changelog</description>
+        <language>en</language>
+
+        <item>
+            <title>Version 1.0</title>
+            <pubDate>Fri, 20 Jun 2025 00:00:00 +0000</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h2>Welcome to Bercus 1.0</h2>
+                <p>First release — focus timer, app & website blocking, ambient sounds, and stats.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/Biggestdaddy101/Bercus.update/releases/download/v1.0/Bercus.dmg"
+                sparkle:edSignature="D+GmK+wHrJ+Ny3kcJ1DEB7k9CecemU/eIfn5cQUJiJ0ohaRcSAx77zo+QJbJcXIZQvhqH0S51lEqrzcWLNDMBA=="
+                length="1260952"
+                type="application/octet-stream"
+            />
+        </item>
+
+    </channel>
+</rss>
